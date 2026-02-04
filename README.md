@@ -1,5 +1,5 @@
 # WITS
-First run the sql query in sql server database:
+First run the sql query in sql server database: <a href="https://github.com/todaysgaurav/WITS_TestApp/blob/master/Database.sql"> Click here for sql</a>
   1. It will create the database
   2. Create the table
 
