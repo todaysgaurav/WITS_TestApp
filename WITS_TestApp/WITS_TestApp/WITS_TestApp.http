@@ -1,0 +1,6 @@
+@WITS_TestApp_HostAddress = http://localhost:5023
+
+GET {{WITS_TestApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
